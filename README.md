@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository hosts **The Ultimate Guide to Data Preprocessing**, an exhaustive, expert-level resource crafted from the perspective of a senior machine learning engineer with MAANG experience. It serves as the definitive single source of truth for data scientists handling non-image datasets (tabular, text, time-series, and sensor/streaming). Grounded in scientific rigor, statistical theory, and production-scale best practices, this guide achieves 95%+ reliability in recommendations.
+This repository hosts **The Ultimate Guide to Data Preprocessing**, an exhaustive, expert-level resource crafted from the perspective of a senior machine learning engineer. It serves as the definitive single source of truth for data scientists handling non-image datasets (tabular, text, time-series, and sensor/streaming). Grounded in scientific rigor, statistical theory, and production-scale best practices, this guide achieves 95%+ reliability in recommendations.
 
 Key features:
 
