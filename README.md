@@ -26,4 +26,4 @@ Whether you're a beginner seeking a roadmap or an expert optimizing for scalabil
 No heavy dependencies required—this is primarily a documentation repo. For implementing the guide:
 
 1. Clone the repo: `git clone https://github.com/Soheib-Kiani/machine-learning-preprocessing-picker.git`
-![Data Preprocessing Decision Tree](doc/data_preprocessing_decision_tree_enhanced.jpg)
+![Data Preprocessing Decision Tree](doc/data_preprocessing_decision_tree_enhanced.png)
