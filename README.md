@@ -1,8 +1,8 @@
 # The Ultimate Guide to Data Preprocessing: A MAANG-Level Roadmap for Machine Learning Excellence
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub Stars](https://img.shields.io/github/stars/yourusername/data-preprocessing-guide.svg?style=social)](https://github.com/yourusername/data-preprocessing-guide/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/yourusername/data-preprocessing-guide.svg?style=social)](https://github.com/yourusername/data-preprocessing-guide/network)
+[![GitHub Stars](https://img.shields.io/github/stars/yourusername/data-preprocessing-guide.svg?style=social)](https://github.com/Soheib-Kiani/machine-learning-preprocessing-picker/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/yourusername/data-preprocessing-guide.svg?style=social)](https://github.com/Soheib-Kiani/machine-learning-preprocessing-picker/network)
 
 ## Overview
 
@@ -26,4 +26,4 @@ Whether you're a beginner seeking a roadmap or an expert optimizing for scalabil
 No heavy dependencies required—this is primarily a documentation repo. For implementing the guide:
 
 1. Clone the repo: `git clone https://github.com/Soheib-Kiani/machine-learning-preprocessing-picker.git`
-"# machine-learning-preprocessing-picker" 
+
